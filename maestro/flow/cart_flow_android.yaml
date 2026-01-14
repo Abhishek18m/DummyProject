@@ -1,0 +1,16 @@
+appId: com.projectname
+---
+- launchApp
+- assertVisible: "Home"
+- tapOn:
+    id: "product_4_add_button"
+- tapOn:
+    id: "cart_icon"
+- assertVisible:
+    id: "cart_screen"
+- tapOn:
+    id: "cart_item_delete_p4"
+- tapOn:
+    id: "back_to_home"
+- assertVisible:
+    id: "home_screen"
